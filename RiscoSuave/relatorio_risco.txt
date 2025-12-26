@@ -1,0 +1,14 @@
+
+## Resumo da Execução
+
+Total Amostras: 1000
+Features: 4
+
+## Análise Econômica
+
+Para um risco latente de 2.500%, o modelo suave impõe um custo sombra de 0.07185.
+Isso reflete a aversão crescente ao risco abaixo do limiar.
+
+## Conclusão Técnica
+
+O modelo suave manteve gradientes não-nulos durante todo o treinamento, enquanto o modelo rígido apresentou gradientes zerados (dead neurons) para casos abaixo do piso.
